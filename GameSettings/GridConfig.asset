@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3beb3aaca6c86b54aaf56c0d4617da66, type: 3}
+  m_Name: GridConfig
+  m_EditorClassIdentifier: 
+  gridWidth: 6
+  gridHeight: 6
+  seaBorder: 3
+  hexPrefab: {fileID: 5804292052864340984, guid: d14e9a7e51fb46f4282af0c0f0d1f7f7,
+    type: 3}
+  seaPrefab: {fileID: 919132149155446097, guid: b299708d391091b48aed83bf6eda0a0e,
+    type: 3}
+  coinPrefab: {fileID: 2563206718869054855, guid: bb83f6ee9460ee14f9ec7bfe845ca2cc,
+    type: 3}
+  moveRadius: 0.5
+  coinSpawnPercentage: 0.1
+  coinRotationSpeedRange: {x: 80, y: 120}
+  coinFloatHeightRange: {x: 0.001, y: 0.0015}
+  coinFloatSpeed: 0.8
+  hexWidth: 1
+  hexHeight: 1
+  spacing: 0.1
